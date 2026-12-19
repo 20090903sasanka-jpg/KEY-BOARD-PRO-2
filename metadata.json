@@ -1,0 +1,6 @@
+{
+  "name": "KEYBOARD PRO",
+  "description": "Liquid Glass Android Keyboard studio featuring English, Sinhala, and Singlish typing, live themes, custom backgrounds, and haptic sound controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
